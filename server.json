@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.codebyjj/animate-photos-mcp-studio",
+  "description": "Kavel is a free AI video generator and AI image generator — 4K clips with sound, and images you can run without an account or a card. Motion-cue builder and Streamable HTTP MCP starter for photo animation.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/CodeByJJ/animate-photos-mcp-studio",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.kavel.ai/video/animate-photos",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.kavel.ai/api/mcp"
+    }
+  ]
+}

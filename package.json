@@ -1,0 +1,27 @@
+{
+  "name": "animate-photos-mcp-studio",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI, Agent Skill, Streamable HTTP MCP helper, and interactive HTML5 motion-cue studio for photo animation workflows.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "bin": {
+    "animate-photos-studio": "./bin/animate-photos-cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "animate-photos",
+    "ai-video",
+    "mcp",
+    "agent-skill",
+    "photo-animation",
+    "motion-cue"
+  ],
+  "license": "MIT",
+  "homepage": "https://codebyjj.github.io/animate-photos-mcp-studio/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CodeByJJ/animate-photos-mcp-studio.git"
+  }
+}
